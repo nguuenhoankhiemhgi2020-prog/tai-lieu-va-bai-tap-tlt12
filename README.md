@@ -315,3 +315,94 @@
 
     global.QuizEngine = QuizEngine;
 })(window);
+/* Bộ máy làm bài QuizEngine */
+.qe-summary {
+    background: #fff;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    margin-bottom: 1.25rem;
+    border-left: 5px solid #0056b3;
+}
+
+.qe-meta { font-size: 0.88rem; color: #666; }
+.qe-score-box { text-align: right; }
+.qe-score { font-size: 1.35rem; font-weight: 700; color: #0056b3; display: block; }
+.qe-subscore { font-size: 0.85rem; color: #444; }
+
+.qe-list { display: flex; flex-direction: column; gap: 1rem; }
+
+.qe-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 1.15rem 1.25rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    border: 1.5px solid #e5e9f0;
+}
+
+.qe-card.is-correct { border-color: #198754; background: #f6fcf9; }
+.qe-card.is-wrong { border-color: #dc3545; background: #fff7f8; }
+
+.qe-q-head { font-weight: 600; margin-bottom: 0.75rem; color: #1f2937; }
+
+.qe-options { display: flex; flex-direction: column; gap: 0.5rem; }
+.qe-option {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.55rem 0.75rem;
+    border-radius: 8px;
+    border: 1px solid #dce3ec;
+    cursor: pointer;
+    background: #fff;
+}
+.qe-option:hover { background: #eef5ff; }
+
+.qe-num-row { display: flex; align-items: center; gap: 0.5rem; }
+.qe-input {
+    width: 190px;
+    max-width: 100%;
+    padding: 0.55rem 0.75rem;
+    border: 1px solid #b9c5d4;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+.qe-unit { font-weight: 600; color: #555; }
+
+.qe-q-actions, .qe-footer-actions {
+    margin-top: 0.85rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.qe-btn {
+    border: none;
+    border-radius: 8px;
+    padding: 0.6rem 1rem;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+.qe-btn-primary { background: #0056b3; color: #fff; }
+.qe-btn-secondary { background: #e7f1ff; color: #0056b3; }
+.qe-btn-ghost { background: #e9ecef; color: #333; }
+
+.qe-feedback {
+    margin-top: 0.75rem;
+    padding: 0.65rem 0.85rem;
+    border-radius: 8px;
+    font-size: 0.92rem;
+}
+.qe-feedback.ok { background: #d1e7dd; color: #0f5132; }
+.qe-feedback.err { background: #f8d7da; color: #842029; }
+.qe-explain { margin-top: 0.35rem; color: #333; font-size: 0.88rem; }
+
+@media (max-width: 600px) {
+    .qe-summary { flex-direction: column; align-items: flex-start; }
+    .qe-score-box { text-align: left; }
+}
